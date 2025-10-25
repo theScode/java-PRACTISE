@@ -1,0 +1,31 @@
+import java.util.Scanner;
+class conversion
+{
+	public void dec_to_bin(int n)
+	{
+
+		int bin;
+		int a=2;
+		int b=n;
+		while(b>=2)
+		{
+			a=n%2;
+			b=b/2;
+			System.out.print(a);
+		}
+	}
+
+}
+
+class con
+{
+	public static void main(String args[])
+
+	{
+		Scanner sc=new Scanner(System.in);
+		int d= sc.nextInt();
+		conversion c = new conversion();
+		c.dec_to_bin(d);
+		
+	}
+}
